@@ -94,10 +94,16 @@ sudo ventoy -i /dev/sdX
 
 ```bash
 # Démarrer en mode live, identifier le clavier
-loadkeys fr
+loadkeys en
+
+# Synchronizing package databases
+pacman -Syy
 
 # Lancer l'installateur
-blackarch-install
+pacman -S archinstall
+
+# Ouvrir l'interface de configuration
+archinstall
 
 # Ou installation manuelle avancée
 fdisk -l
@@ -150,7 +156,7 @@ reboot
 ```
 
 ### 2.4 Ajouter BlackArch sur une Arch Linux existante
-
+ 
 ```bash
 # Télécharger et exécuter le script d'installation du repo
 curl -O https://blackarch.org/strap.sh
